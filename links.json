@@ -77,5 +77,23 @@
     "description": "",
     "color": "pink",
     "locked": false
+  },
+  {
+    "id": "wh-mapping-tool",
+    "title": "WH mapping Tool",
+    "url": "https://broadway-warehouse-api.onrender.com/picker",
+    "description": "Warehouse picker app for barcode-to-location mapping.",
+    "color": "sky",
+    "locked": false,
+    "section": "warehouse"
+  },
+  {
+    "id": "wh-mapping-dashboard",
+    "title": "WH mapping dashboard",
+    "url": "https://broadway-warehouse-api.onrender.com/tools/wms",
+    "description": "Warehouse mapping dashboard and stock view.",
+    "color": "mint",
+    "locked": false,
+    "section": "warehouse"
   }
 ]
