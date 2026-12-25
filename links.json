@@ -69,5 +69,13 @@
     "description": "",
     "color": "lavender",
     "locked": false
+  },
+  {
+    "id": "mapping-dashboard-admin",
+    "title": "Mapping dashboard admin",
+    "url": "https://broadway-warehouse-api.onrender.com/tools/wms#stock",
+    "description": "",
+    "color": "pink",
+    "locked": false
   }
 ]
