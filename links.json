@@ -61,5 +61,13 @@
     "color": "amber",
     "locked": true,
     "section": "central"
+  },
+  {
+    "id": "barcode-mapping-dashboard",
+    "title": "Barcode mapping dashboard",
+    "url": "https://broadway-warehouse-api.onrender.com/tools/wms#stock",
+    "description": "",
+    "color": "lavender",
+    "locked": false
   }
 ]
