@@ -95,5 +95,13 @@
     "color": "mint",
     "locked": false,
     "section": "warehouse"
+  },
+  {
+    "id": "weekly-global-count",
+    "title": "Weekly Global Count",
+    "url": "https://criticalstock.vercel.app/#stock",
+    "description": "",
+    "color": "lavender",
+    "locked": false
   }
 ]
