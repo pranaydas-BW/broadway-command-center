@@ -102,6 +102,7 @@
     "url": "https://criticalstock.vercel.app/#stock",
     "description": "",
     "color": "lavender",
-    "locked": false
+    "locked": false,
+    "section": "store"
   }
 ]
